@@ -116,9 +116,9 @@ document.addEventListener('DOMContentLoaded', () => {
                             img.src = `${folderGambar}/${item.iconName}`;
                             img.alt = item.nama;
                             img.classList = 'z-2 position-absolute start-0 bottom-50 rounded border border-2 border-opacity-50';
+                            img.draggable = 'false';
                             img.style.height = '4rem';
                             img.style.width = '4rem';
-                            img.draggable = 'false';
 
                             const cover = document.createElement('div');
                             cover.classList = "w-100 h-100"
